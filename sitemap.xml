@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://monasteriosanagustin.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/el-monasterio/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/el-monasterio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/the-monastery/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/en/the-monastery/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/el-monasterio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/the-monastery/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/habitaciones/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/habitaciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/rooms/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/en/rooms/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/habitaciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/rooms/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/restaurante/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/restaurante/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/restaurant/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/en/restaurant/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/restaurante/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/restaurant/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/eventos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/eventos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/events/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/en/events/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/eventos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/events/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/san-agustin/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/san-agustin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/san-agustin/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/en/san-agustin/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/san-agustin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/san-agustin/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/reservar/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/reservar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/book/"/>
+  </url>
+  <url>
+    <loc>https://monasteriosanagustin.com/en/book/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monasteriosanagustin.com/reservar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monasteriosanagustin.com/en/book/"/>
+  </url>
+</urlset>
