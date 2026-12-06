@@ -63,79 +63,29 @@
       <span class="label">Book direct</span>
       <h1 style="font-size:clamp(48px,6.4vw,96px)">Book your stay</h1>
     </div>
-    <div class="booking" data-booking>
-      <div>
-        <ol class="steps" data-steps><li>Dates</li><li>Room</li><li>Your details</li><li>Payment</li></ol>
-
-        <section class="step" data-step="1">
-          <h2>When are you visiting?</h2>
-          <div class="form">
-            <div><label for="b-in">Arrival</label><input id="b-in" type="date" required></div>
-            <div><label for="b-out">Departure</label><input id="b-out" type="date" required></div>
-            <div><label for="b-ad">Adults</label><select id="b-ad"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option></select></div>
-            <div><label for="b-ch">Children (0–17)</label><select id="b-ch"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></div>
-          </div>
-          <p class="form-error" role="alert" data-error="1"></p>
-          <div class="step-actions"><button class="btn btn--dark" type="button" data-next="1">Continue</button></div>
-        </section>
-
-        <section class="step" data-step="2" hidden>
-          <h2>Choose your room</h2>
-          <div class="choices" data-choices></div>
-          <p class="form-error" role="alert" data-error="2"></p>
-          <div class="step-actions">
-            <button class="btn btn--dark" type="button" data-next="2">Continue</button>
-            <button class="back-btn" type="button" data-back="2">← Back</button>
-          </div>
-          <p class="note"><a href="https://wa.me/573112775901?text=Hello%2C%20I%20would%20like%20to%20book%20at%20Monasterio%20San%20Agust%C3%ADn%3A" rel="noopener">More than one room, or a group? Message us on WhatsApp.</a></p>
-        </section>
-
-        <section class="step" data-step="3" hidden>
-          <h2>Your details</h2>
-          <form class="form" data-guest novalidate>
-            <div><label for="g-first">First name *</label><input id="g-first" name="first" autocomplete="given-name" maxlength="80" required></div>
-            <div><label for="g-last">Last name *</label><input id="g-last" name="last" autocomplete="family-name" maxlength="80" required></div>
-            <div><label for="g-email">Email *</label><input id="g-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
-            <div><label for="g-phone">Phone / WhatsApp *</label><input id="g-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" required></div>
-            <div><label for="g-country">Country of residence *</label><input id="g-country" name="country" autocomplete="country-name" maxlength="60" required></div>
-            <div><label for="g-arrival">Estimated arrival time</label><input id="g-arrival" name="arrival" type="time"></div>
-            <div class="full"><label for="g-req">Special requests (optional)</label><textarea id="g-req" name="requests" maxlength="500"></textarea></div>
-            <div class="full"><label class="check"><input type="checkbox" name="terms" required> <span>I accept the hotel policies and the use of my data to manage this booking.</span></label></div>
-          </form>
-          <p class="form-error" role="alert" data-error="3"></p>
-          <div class="step-actions">
-            <button class="btn btn--dark" type="button" data-next="3">Continue</button>
-            <button class="back-btn" type="button" data-back="3">← Back</button>
-          </div>
-        </section>
-
-        <section class="step" data-step="4" hidden>
-          <h2>Review and pay</h2>
-          <p class="lead">Secure payment with Mercado Pago. You will be redirected to pay by credit or debit card, PSE or other methods.</p>
-          <div class="pay-methods"><span>Visa</span><span>Mastercard</span><span>Amex</span><span>PSE</span><span>Efecty</span></div>
-          <p class="form-error" role="alert" data-error="4"></p>
-          <div class="step-actions">
-            <button class="btn btn--gold" type="button" data-pay>Pay {total}</button>
-            <button class="back-btn" type="button" data-back="4">← Back</button>
-          </div>
-          <div class="notice" data-demo hidden>
-            <h3>Online payment is not active yet</h3>
-            <p>The hotel is connecting its Mercado Pago account. In the meantime, send your booking on WhatsApp and the team will confirm availability and payment.</p>
-            <a class="btn btn--dark" data-demo-wa href="#" rel="noopener">Send booking on WhatsApp</a>
-          </div>
-          <p class="note">Your booking is confirmed once payment is approved; the hotel will email you the confirmation.</p>
-        </section>
-      </div>
-
-      <aside class="summary" aria-live="polite" data-summary>
-        <h2>Your booking</h2>
-        <p class="small">Choose dates and a room to see the total.</p>
+    <div class="booking">
+      <form class="step" action="https://monasteriosanagustin.com-book.direct/" method="get" data-paxer>
+        <input type="hidden" name="hot_id" value="307"><input type="hidden" name="userLang" value="en"><input type="hidden" name="totalInfants" value="0"><input type="hidden" name="utm_source" value="monasteriosanagustin.com"><input type="hidden" name="utm_medium" value="website"><input type="hidden" name="utm_campaign" value="book_page">
+        <h2>When are you visiting?</h2>
+        <div class="form">
+          <div><label for="b-in">Arrival</label><input id="b-in" name="checkin" type="date" required></div>
+          <div><label for="b-out">Departure</label><input id="b-out" name="checkout" type="date" required></div>
+          <div><label for="b-ad">Adults</label><select id="b-ad" name="totalAdults"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option></select></div>
+          <div><label for="b-ch">Children (0–17)</label><select id="b-ch" name="totalChildren"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></div>
+        </div>
+        <p class="form-error" role="alert" data-error></p>
+        <div class="step-actions"><button class="btn btn--gold" type="submit">Check availability and book</button></div>
+        <p class="note"><a href="https://wa.me/573112775901?text=Hello%2C%20I%20would%20like%20to%20book%20at%20Monasterio%20San%20Agust%C3%ADn%3A" rel="noopener">More than one room, or a group? Message us on WhatsApp.</a></p>
+      </form>
+      <aside class="summary">
+        <h2>Secure booking</h2>
+        <p class="small">We take you to the hotel&#x27;s official booking engine with your dates and guests already filled in. There you see the available rooms and today&#x27;s rates, and confirm your booking with online payment.</p>
       </aside>
     </div>
   </div>
 </section>
-<script id="booking-config" type="application/json">{"lang": "en", "rooms": [{"id": "presidential", "name": "Presidential Suite", "price": 631200, "max": 3, "img": "hab-presidencial", "beds": "1 double + 1 single", "text": "The Monastery's main suite, with room to rest unhurried in front of the mountain landscape."}, {"id": "junior", "name": "Junior Suite with terrace", "price": 557500, "max": 3, "img": "hab-junior", "beds": "1 double + 1 single", "text": "A suite with a private terrace to enjoy mornings and evenings facing the mountains."}, {"id": "accessible", "name": "Accessible Suite", "price": 557500, "max": 3, "img": "hab-accesible", "beds": "1 double + 1 single", "text": "Designed for guests with reduced mobility, with the same charm and comfort as the rest of the Monastery."}, {"id": "family", "name": "Family Suite", "price": 447500, "max": 4, "img": "hab-familiar", "beds": "2 doubles", "text": "Two double beds for travelling with family or friends, with room for everyone."}, {"id": "double", "name": "Double Room", "price": 403500, "max": 2, "img": "hab-matrimonial", "beds": "1 double or king", "text": "For two, with a double or king bed and a mountain view."}, {"id": "twin", "name": "Twin Room", "price": 403500, "max": 2, "img": "hab-twin", "beds": "2 singles", "text": "Two single beds, ideal for friends or colleagues travelling together."}], "maxNights": 30, "t": {"title": "Book · Monasterio San Agustín", "desc": "Book your stay at Monasterio San Agustín and pay securely online with Mercado Pago.", "hero_img": "exterior-torre", "eyebrow": "Book direct", "h1": "Book your stay", "steps": ["Dates", "Room", "Your details", "Payment"], "s1_h": "When are you visiting?", "adults": "Adults", "children": "Children (0–17)", "continue": "Continue", "back": "Back", "s2_h": "Choose your room", "night": "night", "nights": "nights", "total": "Total", "taxes": "Taxes and breakfast included", "select": "Select", "selected": "Selected", "capacity": "Up to {n} guests", "too_many": "Not available for {n} guests", "s3_h": "Your details", "first": "First name", "last": "Last name", "email": "Email", "phone": "Phone / WhatsApp", "country": "Country of residence", "arrival": "Estimated arrival time", "requests": "Special requests (optional)", "terms": "I accept the hotel policies and the use of my data to manage this booking.", "s4_h": "Review and pay", "pay": "Pay {total}", "paying": "Connecting to Mercado Pago…", "secure": "Secure payment with Mercado Pago. You will be redirected to pay by credit or debit card, PSE or other methods.", "methods": ["Visa", "Mastercard", "Amex", "PSE", "Efecty"], "sum_h": "Your booking", "sum_room": "Room", "sum_dates": "Dates", "sum_nights": "Nights", "sum_guests": "Guests", "sum_empty": "Choose dates and a room to see the total.", "err_dates": "Please check the dates: departure must be after arrival.", "err_past": "The arrival date cannot be in the past.", "err_long": "For stays longer than 30 nights, please message us on WhatsApp.", "err_room": "Please choose a room to continue.", "err_fields": "Please fill in the required fields.", "err_email": "Please check your email address.", "err_terms": "Please accept the policies to continue.", "err_server": "We could not reach the payment system. Please try again or message us on WhatsApp.", "demo_h": "Online payment is not active yet", "demo_body": "The hotel is connecting its Mercado Pago account. In the meantime, send your booking on WhatsApp and the team will confirm availability and payment.", "demo_btn": "Send booking on WhatsApp", "wa_intro": "Hello, I would like to book at Monasterio San Agustín:", "note": "Your booking is confirmed once payment is approved; the hotel will email you the confirmation.", "group": "More than one room, or a group? Message us on WhatsApp."}, "wa": "573112775901", "base": "/monasterio-san-agustin-preview", "confirmUrl": "/monasterio-san-agustin-preview/en/book/confirmation/"}</script>
-<script src="/monasterio-san-agustin-preview/assets/js/booking.js?v=196bf638" defer></script>
+<script id="booking-config" type="application/json">{"t": {"err_dates": "Please check the dates: departure must be after arrival.", "err_past": "The arrival date cannot be in the past.", "err_long": "For stays longer than 30 nights, please message us on WhatsApp."}, "maxNights": 30}</script>
+<script src="/monasterio-san-agustin-preview/assets/js/booking.js?v=e91ca2ac" defer></script>
 </main>
 <footer class="site-footer">
   <div class="container">

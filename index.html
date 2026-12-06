@@ -64,10 +64,11 @@
     <h1>El arte de vivir la historia.</h1>
   </div>
   <div class="bookbar container">
-  <form action="/monasterio-san-agustin-preview/reservar/" method="get" data-bookbar>
-    <div class="field"><label for="bb-in">Llegada</label><input id="bb-in" name="in" type="date" required></div>
-    <div class="field"><label for="bb-out">Salida</label><input id="bb-out" name="out" type="date" required></div>
-    <div class="field"><label for="bb-ad">Huéspedes</label><select id="bb-ad" name="adults"><option value="1">1 adulto</option><option value="2" selected>2 adultos</option><option value="3">3 adultos</option><option value="4">4 adultos</option></select></div>
+  <form action="https://monasteriosanagustin.com-book.direct/" method="get" data-bookbar>
+    <input type="hidden" name="hot_id" value="307"><input type="hidden" name="userLang" value="es"><input type="hidden" name="totalInfants" value="0"><input type="hidden" name="utm_source" value="monasteriosanagustin.com"><input type="hidden" name="utm_medium" value="website"><input type="hidden" name="utm_campaign" value="home_bookbar"><input type="hidden" name="totalChildren" value="0">
+    <div class="field"><label for="bb-in">Llegada</label><input id="bb-in" name="checkin" type="date" required></div>
+    <div class="field"><label for="bb-out">Salida</label><input id="bb-out" name="checkout" type="date" required></div>
+    <div class="field"><label for="bb-ad">Huéspedes</label><select id="bb-ad" name="totalAdults"><option value="1">1 adulto</option><option value="2" selected>2 adultos</option><option value="3">3 adultos</option><option value="4">4 adultos</option></select></div>
     <button class="btn btn--dark" type="submit">Ver disponibilidad</button>
   </form>
 </div>
