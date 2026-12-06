@@ -1,0 +1,12 @@
+/* TEAM */
+Website: KPIbara (Hospitality Experts)
+Site: https://kpibara.io/
+Contact: info@kpibara.io
+Role: design, development, content, SEO and ongoing management
+
+/* CLIENT */
+Monasterio San Agustín · Boutique Hotel, San Agustín, Huila, Colombia
+
+/* SITE */
+Languages: Spanish, English
+Standards: HTML5, CSS3, schema.org
