@@ -5,7 +5,7 @@
 - Address: Vereda La Cuchilla, Vía al Estrecho del Río Magdalena, San Agustín, Huila, Colombia
 - Phone / WhatsApp: +57 311 277 5901
 - Email: reservasmonasteriosanagustin@gmail.com
-- Book direct: https://monasteriosanagustin.com/en/book/ (Spanish: https://monasteriosanagustin.com/reservar/)
+- Book direct: https://monasteriosanagustin.com/en/book/ (Spanish: https://monasteriosanagustin.com/reservar/, German: https://monasteriosanagustin.com/de/buchen/)
 - Tourism registry: RNT 46637
 - Languages spoken: Spanish, English, German
 
@@ -35,12 +35,12 @@
 - Non-smoking rooms
 
 ## Pages
-- [The Monastery](https://monasteriosanagustin.com/en/the-monastery/) · [ES](https://monasteriosanagustin.com/el-monasterio/)
-- [Rooms](https://monasteriosanagustin.com/en/rooms/) · [ES](https://monasteriosanagustin.com/habitaciones/)
-- [Restaurant](https://monasteriosanagustin.com/en/restaurant/) · [ES](https://monasteriosanagustin.com/restaurante/)
-- [Events](https://monasteriosanagustin.com/en/events/) · [ES](https://monasteriosanagustin.com/eventos/)
-- [San Agustín](https://monasteriosanagustin.com/en/san-agustin/) · [ES](https://monasteriosanagustin.com/san-agustin/)
-- [Contact](https://monasteriosanagustin.com/en/contact/) · [ES](https://monasteriosanagustin.com/contacto/)
+- [The Monastery](https://monasteriosanagustin.com/en/the-monastery/) · [ES](https://monasteriosanagustin.com/el-monasterio/) · [DE](https://monasteriosanagustin.com/de/das-kloster/)
+- [Rooms](https://monasteriosanagustin.com/en/rooms/) · [ES](https://monasteriosanagustin.com/habitaciones/) · [DE](https://monasteriosanagustin.com/de/zimmer/)
+- [Restaurant](https://monasteriosanagustin.com/en/restaurant/) · [ES](https://monasteriosanagustin.com/restaurante/) · [DE](https://monasteriosanagustin.com/de/restaurant/)
+- [Events](https://monasteriosanagustin.com/en/events/) · [ES](https://monasteriosanagustin.com/eventos/) · [DE](https://monasteriosanagustin.com/de/feiern/)
+- [San Agustín](https://monasteriosanagustin.com/en/san-agustin/) · [ES](https://monasteriosanagustin.com/san-agustin/) · [DE](https://monasteriosanagustin.com/de/san-agustin/)
+- [Contact](https://monasteriosanagustin.com/en/contact/) · [ES](https://monasteriosanagustin.com/contacto/) · [DE](https://monasteriosanagustin.com/de/kontakt/)
 
 ## FAQ
 - Q: What are the check-in and check-out times?

@@ -5,8 +5,8 @@
   if (!root) return;
   var cfg = JSON.parse(document.getElementById('booking-config').textContent);
   var t = cfg.t, lang = cfg.lang;
-  var fmt = new Intl.NumberFormat(lang === 'es' ? 'es-CO' : 'en-US', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 });
-  var dateFmt = new Intl.DateTimeFormat(lang === 'es' ? 'es-CO' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  var fmt = new Intl.NumberFormat(({ es: 'es-CO', de: 'de-DE' })[lang] || 'en-US', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 });
+  var dateFmt = new Intl.DateTimeFormat(({ es: 'es-CO', de: 'de-DE' })[lang] || 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   var $ = function (s, el) { return (el || root).querySelector(s); };
   var $$ = function (s, el) { return Array.prototype.slice.call((el || root).querySelectorAll(s)); };
 

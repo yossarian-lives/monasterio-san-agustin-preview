@@ -8,5 +8,5 @@ Role: design, development, content, SEO and ongoing management
 Monasterio San Agustín · Boutique Hotel, San Agustín, Huila, Colombia
 
 /* SITE */
-Languages: Spanish, English
+Languages: Spanish, English, German
 Standards: HTML5, CSS3, schema.org
